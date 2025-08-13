@@ -1,0 +1,12 @@
+.pt
+*.csv
+*.txt
+*.dem
+*.ckpt
+*pkl
+/replays
+
+/.venv
+/data
+
+/logs
